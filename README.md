@@ -16,11 +16,11 @@ All notebooks run in [Google Colab](https://colab.research.google.com), free of 
 
 | Day | Topic | Notebooks |
 |-----|-------|-----------|
-| 1 | Onboarding & Data | [01 Colab Intro & Setup Check](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/01_Colab_Intro_and_Setup_Check.ipynb) · [02 NumPy & Pandas](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/02_NumPy_and_Pandas.ipynb) · [03 Data Visualization](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/03_Data_Visualization.ipynb) |
-| 2 | Preparing Data & First ML | [04 Data Preprocessing](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/04_Data_Preprocessing.ipynb) · [05 Clustering with K-Means](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/05_Clustering_KMeans.ipynb) |
-| 3 | Supervised Learning | [06 Classification](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/06_Classification.ipynb) · [07 Regression](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/07_Regression.ipynb) |
-| 4 | Neural Networks & Modern ML | [08 Neural Networks](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/08_Neural_Networks.ipynb) · [09 HuggingFace Transformers](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/09_HuggingFace_Transformers.ipynb) |
-| 5 | Project | [10 Project Template](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/10_Project_Template.ipynb) — guided full-day project: pick a dataset, build & evaluate a model, present in 5 minutes  |
+| 1 | Onboarding & Data | [01 Colab Intro & Setup Check](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/01_Colab_Intro_and_Setup_Check.ipynb) · [02 NumPy & Pandas](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/02_NumPy_and_Pandas.ipynb) · [03 Data Visualization](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/03_Data_Visualization.ipynb) |
+| 2 | Preparing Data & First ML | [04 Data Preprocessing](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/04_Data_Preprocessing.ipynb) · [05 Clustering with K-Means](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/05_Clustering_KMeans.ipynb) |
+| 3 | Supervised Learning | [06 Classification](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/06_Classification.ipynb) · [07 Regression](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/07_Regression.ipynb) |
+| 4 | Neural Networks & Modern ML | [08 Neural Networks](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/08_Neural_Networks.ipynb) · [09 HuggingFace Transformers](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/09_HuggingFace_Transformers.ipynb) |
+| 5 | Project | [10 Project Template](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/10_Project_Template.ipynb) — guided full-day project: pick a dataset, build & evaluate a model, present in 5 minutes  |
 
 ### Bonus Material (for fast learners)
 
@@ -28,10 +28,10 @@ Optional, more advanced notebooks in `demos/advanced/`:
 
 | Notebook | Topic |
 |----------|-------|
-| [Bonus: Advanced Seaborn & Marathon Case Study](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/advanced/Bonus_Seaborn_Advanced.ipynb) | Violin plots, KDE, faceting — plus a 40k-runner case study |
-| [Bonus: Support Vector Machines (SVM)](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/advanced/06_5_Support_Vector_Machines.ipynb) | A third classification algorithm — maximum-margin boundaries and kernels |
-| [Bonus: PCA — Dimensionality Reduction](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/advanced/Bonus_PCA_Dimensionality_Reduction.ipynb) | Compressing data for visualization |
-| [Bonus: PCA from Scratch](https://colab.research.google.com/github/LuWidme/uk259/blob/rework/demos/advanced/Bonus_PCA_from_Scratch.ipynb) | The math behind PCA, step by step |
+| [Bonus: Advanced Seaborn & Marathon Case Study](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/advanced/Bonus_Seaborn_Advanced.ipynb) | Violin plots, KDE, faceting — plus a 40k-runner case study |
+| [Bonus: Support Vector Machines (SVM)](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/advanced/06_5_Support_Vector_Machines.ipynb) | A third classification algorithm — maximum-margin boundaries and kernels |
+| [Bonus: PCA — Dimensionality Reduction](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/advanced/Bonus_PCA_Dimensionality_Reduction.ipynb) | Compressing data for visualization |
+| [Bonus: PCA from Scratch](https://colab.research.google.com/github/LuWidme/uk259/blob/main/demos/advanced/Bonus_PCA_from_Scratch.ipynb) | The math behind PCA, step by step |
 
 ## Repository Layout
 
